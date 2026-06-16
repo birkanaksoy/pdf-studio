@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PDF Studio — Support</title>
+<style>
+  :root { --red:#D6322F; --red-d:#A32D2D; --ink:#1c1c1e; --muted:#6b6b70; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.7; background:#fff; }
+  .wrap { max-width: 740px; margin: 0 auto; padding: 48px 24px 80px; }
+  h1 { font-size: 32px; letter-spacing: -.4px; }
+  .sub { color: var(--muted); margin: 8px 0 28px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; }
+  p, li { color: #2b2b2e; }
+  a { color: var(--red-d); }
+  .back { display:inline-block; margin-bottom: 24px; color: var(--red-d); text-decoration: none; font-size: 14px; }
+  .contact { background:#FCEBEB; border-radius: 14px; padding: 20px 22px; margin: 8px 0 8px; }
+  .faq { border-top: 1px solid #ececec; padding-top: 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← PDF Studio</a>
+  <h1>Support</h1>
+  <p class="sub">Help and contact for PDF Studio.</p>
+
+  <div class="contact">
+    <h2 style="margin-top:0">Get in touch</h2>
+    <p>Questions, bugs, or feature requests? Email <a href="mailto:abirkan.aksoy@gmail.com">abirkan.aksoy@gmail.com</a> and we'll get back to you.</p>
+  </div>
+
+  <div class="faq">
+    <h2>How do I scan a document?</h2>
+    <p>Open the Tools tab → Scan Document, or tap Scan on the Home screen. Point the camera at your document; edges are detected automatically. The document scanner requires a real device (it isn't available in the Simulator).</p>
+
+    <h2>How do I make a scan searchable?</h2>
+    <p>When reviewing a scan, keep "Make searchable (OCR)" turned on before saving. PDF Studio adds an on-device text layer so you can search the document.</p>
+
+    <h2>Does "PDF to Word" keep the original layout?</h2>
+    <p>PDF Studio extracts the text from your PDF and exports it as an editable .docx (or .txt) file. It preserves the text and paragraphs, not the exact visual layout, fonts, or images.</p>
+
+    <h2>Where are my files stored? Are they uploaded?</h2>
+    <p>All files are stored locally inside the app on your device and are never uploaded. PDF Studio works fully offline and collects no data.</p>
+
+    <h2>How does compression work?</h2>
+    <p>Compression re-encodes pages as optimized images to reduce file size. It works best on scans and image-heavy PDFs. If a file is already small, PDF Studio leaves it unchanged.</p>
+
+    <h2>Which devices are supported?</h2>
+    <p>iPhone and iPad running iOS / iPadOS 18 or later.</p>
+  </div>
+</div>
+</body>
+</html>
